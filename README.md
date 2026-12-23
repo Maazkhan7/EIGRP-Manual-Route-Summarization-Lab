@@ -25,6 +25,8 @@ As networks grow, routing tables can balloon with dozens of individual subnet en
 
 ## 🗺️ Network Topology
 
+![Network topology](images/topology.png)
+
 ```
 L1: 192.1.65.0/24                              L1: 200.100.150.0/26
 L2: 192.1.66.0/24                              L2: 200.100.150.64/26
@@ -222,6 +224,30 @@ A `/22` mask spans exactly **4 contiguous /24 networks**. Counting from `192.1.6
 - Cisco Packet Tracer
 - Cisco IOS (EIGRP, Loopback Interfaces, Manual Route Summarization)
 - `show ip protocols`, `show ip route`, `ip summary-address eigrp`
+
+---
+
+## 📸 Screenshots
+
+**R2 IP protocols**
+
+![R2 IP protocols](images/01-r2-ip-protocols.png)
+
+**R1 IP protocols 4 networks**
+
+![R1 IP protocols 4 networks](images/02-r1-ip-protocols-4-networks.png)
+
+**R1 IP protocols**
+
+![R1 IP protocols](images/03-r1-ip-protocols.png)
+
+**R1 IP route**
+
+![R1 IP route](images/04-r1-ip-route.png)
+
+**IP route**
+
+![IP route](images/05-ip-route.png)
 
 ---
 
